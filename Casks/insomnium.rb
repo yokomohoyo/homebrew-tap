@@ -1,6 +1,6 @@
 cask "insomnium" do
-  version "0.16.0"
-  sha256 "e8c9a04dcde503a108da0f3d64184b70310fd00ab29061a6ec4c7074791cdaa5"
+  version "0.16.1"
+  sha256 "96156969d31f13fc3c4f98ac712ce94f4f07a4b552a2ef8327f08c7f2db5a4b6"
 
   url "https://github.com/yokomohoyo/insomnium/releases/download/#{version}/Insomnium.Core-#{version}.dmg"
   name "Insomnium"
